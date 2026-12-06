@@ -16,7 +16,7 @@ A Kodi add-on that exports movies, TV shows, bookmark folders, and collections f
 - Installed & logged-in **kino.pub add-on (`video.kino.pub` v3.6.2+)**
 
 ### Quick Setup
-1. Download `context.kino.pub.strm-1.2.1.zip` from **[Releases](https://github.com/<your-username>/<your-repository>/releases)** and install it in Kodi via **Add-ons → Install from zip file**.
+1. Download the add-on ZIP via **[Download ZIP](https://github.com/Kampfader/context.kino.pub.strm/archive/refs/heads/main.zip)** (or click **Code → Download ZIP** at the top of this page) and install it in Kodi via **Add-ons → Install from zip file**.
 2. Open the add-on settings and choose your output folder under **General → Change output folder...** (default: `special://profile/KinoWatch-Library`).
 3. Add the generated **`Movies`** and **`Shows`** folders as video sources in Kodi (**Media → Library → Videos → Add videos...**) with the matching scrapers.
 
@@ -48,7 +48,7 @@ Ein Kodi-Add-on, das Filme, Serien, Lesezeichen-Ordner und Collections aus dem k
 - Installiertes & eingeloggtes **kino.pub-Add-on (`video.kino.pub` ab v3.6.2)**
 
 ### Kurzanleitung
-1. Lade `context.kino.pub.strm-1.2.1.zip` unter **[Releases](https://github.com/<your-username>/<your-repository>/releases)** herunter und installiere sie in Kodi über **Add-ons → Aus ZIP-Datei installieren**.
+1. Lade das Add-on über **[ZIP herunterladen](https://github.com/Kampfader/context.kino.pub.strm/archive/refs/heads/main.zip)** (oder oben über **Code → Download ZIP**) herunter und installiere es in Kodi über **Add-ons → Aus ZIP-Datei installieren**.
 2. Lege in den Add-on-Einstellungen unter **Allgemein → Zielordner ändern ...** den Speicherort fest (Standard: `special://profile/KinoWatch-Library`).
 3. Füge die erzeugten Unterordner **`Movies`** und **`Shows`** unter **Medien → Bibliothek → Videos → Videos hinzufügen...** mit dem jeweiligen Scraper als Videoquellen hinzu.
 
