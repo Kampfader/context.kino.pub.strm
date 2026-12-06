@@ -1,25 +1,39 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<addon id="context.kino.pub.strm" name="kino.pub to STRM" version="2.0.0" provider-name="Du">
+<addon id="context.kino.pub.strm" name="STRM Sync Kino.watch" version="1.2.1" provider-name="Du">
   <requires>
     <import addon="xbmc.python" version="3.0.0"/>
     <import addon="video.kino.pub" version="3.6.2"/>
     <import addon="script.module.pysocks" version="1.7.0"/>
     <import addon="script.module.inputstreamhelper" version="0.5.7" optional="true"/>
   </requires>
-  
   <extension point="kodi.context.item">
     <menu id="kodi.core.main">
       <item library="context.py">
-        <label>zur Bibliothek hinzufügen</label>
-        <visible>String.StartsWith(ListItem.Path,plugin://video.kino.pub/)</visible>
+        <label>30002</label>
+        <visible>String.IsEqual(Container.PluginName,video.kino.pub) | String.StartsWith(Container.FolderPath,plugin://video.kino.pub/) | String.StartsWith(ListItem.FilenameAndPath,plugin://video.kino.pub/) | String.StartsWith(ListItem.Path,plugin://video.kino.pub/)</visible>
       </item>
     </menu>
   </extension>
-  
-  <extension point="xbmc.service" library="service.py" start="startup" />
-  
+  <extension point="xbmc.service" library="service.py"/>
+  <extension point="xbmc.python.script" library="script.py">
+    <provides>executable</provides>
+  </extension>
   <extension point="xbmc.addon.metadata">
-    <summary lang="de_DE">Erstellt und synchronisiert .strm Dateien aus kino.pub</summary>
+    <news>1.2.1: Default output folder changed to special://profile/KinoWatch-Library; swapped "Change output folder..." above "Output folder" in settings; added confirmation prompt to delete associated .strm files when removing a subscription; fixed ID detection and added full export/subscription support for Collections in video.kino.pub.
+1.2.0: Individual TV shows and movies can now be subscribed directly from the context menu. Added a quick action menu when clicking "Sync as STRM" on already-subscribed folders or titles (update now, export once, toggle mirror mode, unsubscribe), single-subscription sync in "Manage subscriptions", and custom add-on icon and fanart.
+1.1.5: Fixed context menu visibility inside video.kino.pub (checks Container.PluginName, Container.FolderPath, and ListItem.FilenameAndPath in addition to ListItem.Path).
+1.1.4: Default output folder is now special://profile/Kino.watch.library (works on Android, Linux and Windows). Changing the output folder no longer confuses mirror mode.
+1.1.3: Output folder is now always shown in the add-on settings (empty field is filled with /storage/emulated/0/Kino.watch.library)
+1.1.2: Settings and structure like "STRM Sync Disney+": output folder (default /storage/emulated/0/Kino.watch.library, changeable), subscriptions for bookmark folders, automatic update interval, message level, mirror mode with safety checks, built-in folder browser (Programs > STRM Sync Kino.watch). Data still comes from the kino.pub API.</news>
+    <summary lang="en_GB">Sync kino.pub bookmark folders, collections, series, and movies as .strm files</summary>
+    <summary lang="de_DE">kino.pub-Lesezeichen-Ordner, Collections, Serien und Filme als .strm-Dateien synchronisieren</summary>
+    <description lang="en_GB">Adds "Sync as STRM" to the context menu of kino.pub bookmark folders, collections, and individual series or movies (one-time export or subscription). Movies and episodes are written as .strm files in the Kodi library folder structure; subscribed folders and titles can be updated manually or automatically, optionally in mirror mode. Requires the video.kino.pub add-on.</description>
+    <description lang="de_DE">Fügt im Kontextmenü von kino.pub-Lesezeichen-Ordnern, Collections sowie einzelnen Serien und Filmen den Eintrag "Als STRM synchronisieren" hinzu (einmaliger Export oder Abo). Filme und Folgen werden als .strm-Dateien in der Kodi-Bibliotheksstruktur geschrieben; abonnierte Ordner und Titel lassen sich manuell oder automatisch aktualisieren, auf Wunsch im Spiegel-Modus. Benötigt das Addon video.kino.pub.</description>
     <platform>all</platform>
+    <license>MIT</license>
+    <assets>
+      <icon>resources/icon.png</icon>
+      <fanart>resources/fanart.jpg</fanart>
+    </assets>
   </extension>
 </addon>

@@ -1,0 +1,372 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: context.kino.pub.strm\n"
+"Language: de_DE\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgctxt "#30001"
+msgid "STRM Sync Kino.watch"
+msgstr "STRM Sync Kino.watch"
+
+msgctxt "#30002"
+msgid "Sync as STRM"
+msgstr "Als STRM synchronisieren"
+
+msgctxt "#30100"
+msgid "General"
+msgstr "Allgemein"
+
+msgctxt "#30101"
+msgid "Output folder"
+msgstr "Zielordner"
+
+msgctxt "#30104"
+msgid "Overwrite existing .strm files (single export only)"
+msgstr "Vorhandene .strm-Dateien überschreiben (nur Einzel-Export)"
+
+msgctxt "#30105"
+msgid "Update video library after export"
+msgstr "Videobibliothek nach dem Export aktualisieren"
+
+msgctxt "#30106"
+msgid "Ask for confirmation before exporting folders"
+msgstr "Vor dem Export von Ordnern nachfragen"
+
+msgctxt "#30110"
+msgid "Subscriptions and automatic update"
+msgstr "Abos und automatische Aktualisierung"
+
+msgctxt "#30111"
+msgid "Automatic update of subscriptions"
+msgstr "Automatische Aktualisierung der Abos"
+
+msgctxt "#30112"
+msgid "Messages during automatic update"
+msgstr "Meldungen bei automatischer Aktualisierung"
+
+msgctxt "#30113"
+msgid "Update all subscriptions now"
+msgstr "Jetzt alle Abos aktualisieren"
+
+msgctxt "#30114"
+msgid "Manage subscriptions"
+msgstr "Abos verwalten"
+
+msgctxt "#30115"
+msgid "Mirror mode safety: max. share of files that may be deleted at once (%)"
+msgstr "Spiegel-Modus Sicherung: max. Anteil Dateien, die auf einmal gelöscht werden dürfen (%)"
+
+msgctxt "#30116"
+msgid "Clean video library after files were deleted"
+msgstr "Videobibliothek bereinigen, nachdem Dateien gelöscht wurden"
+
+msgctxt "#30117"
+msgid "Browse kino.pub bookmark folders and export"
+msgstr "kino.pub-Lesezeichen-Ordner durchsuchen und exportieren"
+
+msgctxt "#30118"
+msgid "Change output folder..."
+msgstr "Zielordner ändern ..."
+
+msgctxt "#30120"
+msgid "Off"
+msgstr "Aus"
+
+msgctxt "#30121"
+msgid "At Kodi start"
+msgstr "Beim Kodi-Start"
+
+msgctxt "#30122"
+msgid "Every 6 hours"
+msgstr "Alle 6 Stunden"
+
+msgctxt "#30123"
+msgid "Every 12 hours"
+msgstr "Alle 12 Stunden"
+
+msgctxt "#30124"
+msgid "Daily"
+msgstr "Täglich"
+
+msgctxt "#30125"
+msgid "Weekly"
+msgstr "Wöchentlich"
+
+msgctxt "#30130"
+msgid "None"
+msgstr "Keine"
+
+msgctxt "#30131"
+msgid "Summary only"
+msgstr "Nur Zusammenfassung"
+
+msgctxt "#30132"
+msgid "Progress and summary"
+msgstr "Fortschritt und Zusammenfassung"
+
+msgctxt "#30200"
+msgid "Select output folder for the .strm files"
+msgstr "Zielordner für die .strm-Dateien wählen"
+
+msgctxt "#30201"
+msgid "Export '%s' to:[CR]%s"
+msgstr "'%s' exportieren nach:[CR]%s"
+
+msgctxt "#30202"
+msgid "Scanning: %s"
+msgstr "Durchsuche: %s"
+
+msgctxt "#30203"
+msgid "Created: %d movies, %d episodes"
+msgstr "Erstellt: %d Filme, %d Folgen"
+
+msgctxt "#30204"
+msgid "Done.[CR]New movies: %d[CR]New episodes: %d[CR]Already existing: %d[CR]Skipped (duplicates, unknown types): %d[CR][CR]Folder: %s"
+msgstr "Fertig.[CR]Neue Filme: %d[CR]Neue Folgen: %d[CR]Bereits vorhanden: %d[CR]Übersprungen (Duplikate, unbekannte Typen): %d[CR][CR]Ordner: %s"
+
+msgctxt "#30205"
+msgid "Cancelled.[CR]New movies: %d[CR]New episodes: %d"
+msgstr "Abgebrochen.[CR]Neue Filme: %d[CR]Neue Folgen: %d"
+
+msgctxt "#30206"
+msgid "No playable items found."
+msgstr "Keine abspielbaren Einträge gefunden."
+
+msgctxt "#30207"
+msgid "Export failed: %s"
+msgstr "Export fehlgeschlagen: %s"
+
+msgctxt "#30211"
+msgid "[%d/%d] %s"
+msgstr "[%d/%d] %s"
+
+msgctxt "#30212"
+msgid "Subscription added: %s"
+msgstr "Abo hinzugefügt: %s"
+
+msgctxt "#30213"
+msgid "This folder is already a subscription."
+msgstr "Dieser Ordner ist bereits ein Abo."
+
+msgctxt "#30214"
+msgid "No subscriptions yet. Use 'Sync as STRM' on a bookmark folder."
+msgstr "Noch keine Abos. Auf einem Lesezeichen-Ordner 'Als STRM synchronisieren' wählen."
+
+msgctxt "#30215"
+msgid "Subscriptions updated: %d new movies, %d new episodes"
+msgstr "Abos aktualisiert: %d neue Filme, %d neue Folgen"
+
+msgctxt "#30216"
+msgid "Subscriptions checked: nothing new"
+msgstr "Abos geprüft: nichts Neues"
+
+msgctxt "#30217"
+msgid "Done (%d subscriptions).[CR]New movies: %d[CR]New episodes: %d[CR]Already existing: %d"
+msgstr "Fertig (%d Abos).[CR]Neue Filme: %d[CR]Neue Folgen: %d[CR]Bereits vorhanden: %d"
+
+msgctxt "#30218"
+msgid "Subscriptions (select one to edit)"
+msgstr "Abos (zum Bearbeiten auswählen)"
+
+msgctxt "#30219"
+msgid "%s  (last: %s, +%d)"
+msgstr "%s  (zuletzt: %s, +%d)"
+
+msgctxt "#30220"
+msgid "Remove subscription '%s'?"
+msgstr "Abo '%s' wirklich entfernen?"
+
+msgctxt "#30221"
+msgid "never"
+msgstr "noch nie"
+
+msgctxt "#30222"
+msgid "Update all subscriptions now"
+msgstr "Jetzt alle Abos aktualisieren"
+
+msgctxt "#30223"
+msgid "Manage subscriptions"
+msgstr "Abos verwalten"
+
+msgctxt "#30224"
+msgid "Settings"
+msgstr "Einstellungen"
+
+msgctxt "#30226"
+msgid "The folder will also be remembered as a subscription."
+msgstr "Der Ordner wird zusätzlich als Abo gemerkt."
+
+msgctxt "#30227"
+msgid "%d removed"
+msgstr "%d entfernt"
+
+msgctxt "#30228"
+msgid "Removed: %d"
+msgstr "Entfernt: %d"
+
+msgctxt "#30229"
+msgid "nothing was found in the folder (not logged in?)"
+msgstr "im Ordner wurde nichts gefunden (nicht eingeloggt?)"
+
+msgctxt "#30230"
+msgid "the listing was incomplete (errors)"
+msgstr "die Auflistung war unvollständig (Fehler)"
+
+msgctxt "#30231"
+msgid "Mirror mode for '%s' stopped: %s.[CR]Delete %d files anyway?"
+msgstr "Spiegel-Modus für '%s' gestoppt: %s.[CR]Trotzdem %d Dateien löschen?"
+
+msgctxt "#30232"
+msgid "%d of %d titles would disappear"
+msgstr "%d von %d Titeln würden verschwinden"
+
+msgctxt "#30233"
+msgid "Mirror mode stopped for '%s': %s"
+msgstr "Spiegel-Modus für '%s' gestoppt: %s"
+
+msgctxt "#30234"
+msgid "Mirror mode: %s (select to switch)"
+msgstr "Spiegel-Modus: %s (zum Umschalten wählen)"
+
+msgctxt "#30235"
+msgid "on"
+msgstr "an"
+
+msgctxt "#30236"
+msgid "off"
+msgstr "aus"
+
+msgctxt "#30237"
+msgid " [mirror]"
+msgstr " [Spiegel]"
+
+msgctxt "#30238"
+msgid "Enable mirror mode for this subscription?[CR]Titles that disappear from the folder are then deleted (only .strm files created by this add-on)."
+msgstr "Spiegel-Modus für dieses Abo aktivieren?[CR]Titel, die aus dem Ordner verschwinden, werden dann gelöscht (nur .strm-Dateien, die dieses Addon angelegt hat)."
+
+msgctxt "#30239"
+msgid "Remove subscription"
+msgstr "Abo entfernen"
+
+msgctxt "#30240"
+msgid "Back"
+msgstr "Zurück"
+
+msgctxt "#30241"
+msgid "Browse kino.pub bookmark folders and export"
+msgstr "kino.pub-Lesezeichen-Ordner durchsuchen und exportieren"
+
+msgctxt "#30242"
+msgid "» Export this folder"
+msgstr "» Diesen Ordner exportieren"
+
+msgctxt "#30243"
+msgid "» Sync this folder (subscription)"
+msgstr "» Diesen Ordner synchronisieren (Abo)"
+
+msgctxt "#30244"
+msgid "‹ Back"
+msgstr "‹ Zurück"
+
+msgctxt "#30245"
+msgid "The bookmark folders could not be loaded. Is the kino.pub add-on installed and logged in?"
+msgstr "Die Lesezeichen-Ordner konnten nicht geladen werden. Ist das kino.pub-Addon installiert und eingeloggt?"
+
+msgctxt "#30246"
+msgid "Output folder set: %s"
+msgstr "Zielordner gesetzt: %s"
+
+msgctxt "#30247"
+msgid "No bookmark folders found."
+msgstr "Keine Lesezeichen-Ordner gefunden."
+
+msgctxt "#30251"
+msgid "Folder '%s': %d title(s) could not be loaded (see log)"
+msgstr "Ordner '%s': %d Titel konnten nicht geladen werden (siehe Log)"
+
+msgctxt "#30252"
+msgid "No valid ID found."
+msgstr "Keine gültige ID gefunden."
+
+msgctxt "#30253"
+msgid "Loading data from server..."
+msgstr "Lade Daten vom Server..."
+
+msgctxt "#30254"
+msgid "API request failed."
+msgstr "API-Abfrage fehlgeschlagen."
+
+msgctxt "#30255"
+msgid "Already exported"
+msgstr "Bereits exportiert"
+
+msgctxt "#30256"
+msgid "Cancel"
+msgstr "Abbrechen"
+
+msgctxt "#30257"
+msgid "Update (add missing)"
+msgstr "Aktualisieren (Fehlendes hinzufügen)"
+
+msgctxt "#30258"
+msgid "Delete from output folder"
+msgstr "Aus dem Zielordner löschen"
+
+msgctxt "#30259"
+msgid "Exported: %d movies, %d episodes"
+msgstr "Exportiert: %d Filme, %d Folgen"
+
+msgctxt "#30260"
+msgid "Deleted from the output folder."
+msgstr "Aus dem Zielordner gelöscht."
+msgctxt "#30261"
+msgid "» Export once"
+msgstr "» Einmalig exportieren"
+
+msgctxt "#30262"
+msgid "» Sync as subscription"
+msgstr "» Als Abo synchronisieren"
+
+msgctxt "#30263"
+msgid "» Update this subscription now"
+msgstr "» Dieses Abo jetzt aktualisieren"
+
+msgctxt "#30264"
+msgid "» Export once (keep subscription)"
+msgstr "» Einmalig exportieren / verwalten"
+
+msgctxt "#30265"
+msgid " [Folder]"
+msgstr " [Ordner]"
+
+msgctxt "#30266"
+msgid " [Series]"
+msgstr " [Serie]"
+
+msgctxt "#30267"
+msgid " [Movie]"
+msgstr " [Film]"
+
+msgctxt "#30268"
+msgid "Update now"
+msgstr "Jetzt aktualisieren"
+
+msgctxt "#30269"
+msgid "Already subscribed: %s"
+msgstr "Bereits abonniert: %s"
+
+msgctxt "#30270"
+msgid "Subscription removed."
+msgstr "Abo entfernt."
+
+msgctxt "#30271"
+msgid "Also delete the associated %d .strm file(s)?"
+msgstr "Sollen die dazugehörigen %d .strm-Dateien ebenfalls gelöscht werden?"
+
+msgctxt "#30272"
+msgid "Subscription removed (%d .strm files deleted)."
+msgstr "Abo entfernt (%d .strm-Dateien gelöscht)."
+
+msgctxt "#30273"
+msgid " [Collection]"
+msgstr " [Collection]"

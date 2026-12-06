@@ -1,0 +1,28 @@
+1.2.1
+- Standard-Zielordner am Ende auf 'KinoWatch-Library' angepasst (special://profile/KinoWatch-Library)
+- In den Einstellungen 'Zielordner ändern ...' nach ganz oben über 'Zielordner' verschoben
+- Beim Entfernen eines Abos wird jetzt gefragt, ob die dazugehörigen .strm-Dateien ebenfalls gelöscht werden sollen
+- Collections im kino.pub-Addon werden jetzt erkannt (Behebung von 'Keine gültige ID gefunden') und lassen sich exportieren oder abonnieren
+
+1.2.0
+- Einzelne Serien und Filme lassen sich jetzt direkt über das Kontextmenü als Abo verfolgen (oder weiterhin einmalig exportieren)
+- Kontextmenü-Schnellmenü für bereits abonnierte Ordner, Serien und Filme: direkt aktualisieren, einmalig exportieren, Spiegel-Modus umschalten oder Abo entfernen
+- Einzelnes Abo direkt unter 'Abos verwalten' aktualisierbar sowie Typ-Kennzeichnung ([Ordner], [Serie], [Film])
+- Eigenes Add-on-Icon (resources/icon.png) und Fanart (resources/fanart.jpg) hinzugefügt
+
+1.1.5
+- Kontextmenü-Sichtbarkeit im kino.pub-Addon (video.kino.pub) behoben (prüft jetzt Container.PluginName, Container.FolderPath und ListItem.FilenameAndPath zusätzlich zu ListItem.Path)
+
+1.1.4
+- Standard-Zielordner jetzt special://profile/Kino.watch.library (funktioniert unter Android, Linux und Windows)
+- Zielordner-Wechsel: Abos verfolgen nur noch die Dateien im neuen Ordner (der Spiegel-Modus meldet nicht mehr "alles würde verschwinden"); alte Dateien bleiben unangetastet liegen
+
+1.1.3
+- Zielordner steht jetzt immer in den Addon-Einstellungen (ein leeres Feld wird mit /storage/emulated/0/Kino.watch.library gefüllt)
+
+1.1.2
+- Einstellungen und Aufbau wie "STRM Sync Disney+"
+- Zielordner (Standard: /storage/emulated/0/Kino.watch.library) per Textfeld oder Ordnerauswahl änderbar
+- Lesezeichen-Ordner als Abo, automatische Aktualisierung, Spiegel-Modus mit Sicherungen
+- Eintrag unter Programme: Ordner durchsuchen, Abos aktualisieren/verwalten
+- Daten kommen weiterhin über die kino.pub-API
